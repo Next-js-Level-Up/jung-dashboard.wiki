@@ -52,3 +52,18 @@ The `<Image>` Component is an extension of the HTML `<img>` tag, and comes w
 ### Reference
 
 https://www.youtube.com/watch?v=XL3gth5Bmjw&ab_channel=ByteGrad
+
+## CH4 - **Creating Layouts and Pages**
+
+### Pages
+
+
+Next.js uses file-system routing where **folders** are used to create nested routes. Each folder represents a **route segment** that maps to a **URL segment**.
+
+### Layout
+
+One benefit of using layouts in Next.js is that on navigation, only the page components update while the layout won't re-render. This is called [[partial rendering](https://nextjs.org/docs/app/building-your-application/routing/linking-and-navigating#4-partial-rendering)](https://nextjs.org/docs/app/building-your-application/routing/linking-and-navigating#4-partial-rendering):
+
+Any UI you add to the root layout will be shared across **all** pages in your application
+
+Since the new layout you've just created (`/app/dashboard/layout.tsx`) is unique to the dashboard pages,
