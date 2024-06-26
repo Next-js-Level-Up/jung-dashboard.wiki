@@ -67,3 +67,14 @@ One benefit of using layouts in Next.js is that on navigation, only the page com
 Any UI you add to the root layout will be shared across **all** pages in your application
 
 Since the new layout you've just created (`/app/dashboard/layout.tsx`) is unique to the dashboard pages,
+
+## CH5 - Navigating Between Pages
+
+
+
+`<Link>` allows you to do [[client-side navigation](https://nextjs.org/docs/app/building-your-application/routing/linking-and-navigating#how-routing-and-navigation-works)](https://nextjs.org/docs/app/building-your-application/routing/linking-and-navigating#how-routing-and-navigation-works) with JavaScript.
+To improve the navigation experience, Next.js automatically code splits your application by route segments. 
+Splitting code by routes means that pages become isolated. If a certain page throws an error, the rest of the application will still work.
+
+whenever [`[<Link>](https://nextjs.org/docs/api-reference/next/link)`](https://nextjs.org/docs/api-reference/next/link) components appear in the browser's viewport, Next.js automatically **prefetches** the code for the linked route in the background.
+By the time the user clicks the link, the code for the destination page will already be loaded in the background, and this is what makes the page transition near-instant!
