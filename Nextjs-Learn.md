@@ -24,3 +24,31 @@ export default function InvoiceStatus({ status }: { status: string }) {
     // ...
 )}
 ```
+
+## CH3 - Optimizing Fonts and Images
+
+### Fonts
+
+[Cumulative Layout Shift](https://vercel.com/blog/how-core-web-vitals-affect-seo) is a metric used by Google to evaluate the performance and user experience of a website. 
+
+
+
+Next.js automatically optimizes fonts in the application when you use the `next/font` module. 
+
+It downloads font files at build time and hosts them with your other static assets.
+
+### Images
+
+The `<Image>` Component is an extension of the HTML `<img>` tag, and comes with automatic image optimization, such as:
+
+- Preventing layout shift automatically when images are loading.
+- Resizing images to avoid shipping large images to devices with a smaller viewport.
+- Lazy loading images by default (images load as they enter the viewport).
+- Serving images in modern formats, like [[WebP](https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Image_types#webp)](https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Image_types#webp) and [[AVIF](https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Image_types#avif_image)](https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Image_types#avif_image), when the browser supports it.
+
+- set the `width` and `height` of your images to avoid layout shift, these should be an aspect ratio **identical** to the source image.
+- Images without dimensions and web fonts are common causes of layout shift due to the browser having to download additional resources.
+
+### Reference
+
+https://www.youtube.com/watch?v=XL3gth5Bmjw&ab_channel=ByteGrad
